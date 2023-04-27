@@ -17,7 +17,6 @@ function App() {
   ...
   const [epaves, setEpaves] = useState(sourceEpaves);
   ...
-
 ```
 Est précisé ici "Fake", car généralement les données ne sont pas statiques dans l'application, elles viennent d'un appel API ↓
 
@@ -26,7 +25,6 @@ Est précisé ici "Fake", car généralement les données ne sont pas statiques 
 Ici nous devons faire appel à un effet qui s'exécutera une seule fois au montage du composant (grâce au tableau de dépendance vide en second argument de useEffect())
 
 ```
-
 function App() {
   const [epaves, setEpaves] = useState(null);
 
