@@ -1,0 +1,25 @@
+# Projet Epaves
+
+Ce projet à pour but d'afficher les différentes des épaves de la zone économique exclusive française (ZEE)
+[-> Plus de détails sur les sources ](https://services.data.shom.fr/geonetwork/srv/fre/catalog.search#/metadata/BDML_EPAVES.xml)
+
+## Composants "Pages"
+
+1. Main.jsx - point d'entrée du site
+2. App.jsx - Chargement des données et gestion de l'affichage des différentes pages
+3. Home.jsx - Page d'accueil
+4. List.jsx - Liste des épaves avec filtres
+
+## Composants "Layout"
+
+1. Header
+2. Mapheader
+3. Footer
+
+## Composants "utilitaires"
+
+1. Card.jsx
+2. Filter.jsx
+
+## Fixtures
+Retrouvez un jeu de données au format GEOJSON dans le dossier src/datas/epaves-zee.json
