@@ -8,7 +8,7 @@
 ### Via un jeu de données statiques (fixtures)
 
 Les données au format json sont directement exploitable en important le contenu dans une variable dédiée 
-```
+```javascript
 // Data fake
 import sourceEpaves from "./datas/epaves-zee.json";
 ...
@@ -24,7 +24,7 @@ Est précisé ici "Fake", car généralement les données ne sont pas statiques 
 
 Ici nous devons faire appel à un effet qui s'exécutera une seule fois au montage du composant (grâce au tableau de dépendance vide en second argument de useEffect())
 
-```
+```javascript
 function App() {
   const [epaves, setEpaves] = useState(null);
 
@@ -49,7 +49,7 @@ function App() {
 
 Nous retrouvons dans ce composant un gestionnaire pour afficher un loader le temps de récupérer les données.
 Nous définissons aussi une petite fonction qui permettra de changer de "page"
-```
+```javascript
  function App() {
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState("home");
