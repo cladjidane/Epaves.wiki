@@ -1,7 +1,15 @@
 Ce projet à pour but d'afficher les différentes des épaves de la zone économique exclusive française (ZEE)
 [-> Plus de détails sur les sources ](https://services.data.shom.fr/geonetwork/srv/fre/catalog.search#/metadata/BDML_EPAVES.xml)
 
-Installation du projet 
+## Installation
+
+Copie des fichiers en local
+```nodejs
+git clone git@github.com:cladjidane/Epaves.git
+cd Epaves 
+```
+
+Puis installation des dépendances
 ```nodejs
 npm install
 ```
