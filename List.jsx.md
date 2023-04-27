@@ -1,6 +1,4 @@
-## List.jsx
-
-### Effet (useEffet()) - ligne 19
+## Effet (useEffet()) - ligne 19
 
 Cet effet va nous permettre d'observer les changements sur la variable d'état "Filtres". A chaque changement de celle-ci le code de l'effet va être executé.
 
