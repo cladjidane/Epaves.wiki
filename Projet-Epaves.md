@@ -10,9 +10,9 @@ Ce projet à pour but d'afficher les différentes des épaves de la zone économ
 
 ## Composants "Layout"
 
-1. Header
-2. Mapheader
-3. Footer
+1. Header.jsx
+2. Mapheader.jsx
+3. Footer.jsx
 
 ## Composants "utilitaires"
 
