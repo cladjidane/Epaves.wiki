@@ -45,5 +45,34 @@ function App() {
   }, []); // <- Tableau vide pour n'executer l'effet qu'une seule fois au montage du composant !
   ...
 ```
+## A noter
 
+Nous retrouvons dans ce composant un gestionnaire pour afficher un loader le temps de récupérer les données.
+Nous définissons aussi une petite fonction qui permettra de changer de "page"
+```
+  ...
+  const [loading, setLoading] = useState(true);
+  const [page, setPage] = useState("home");
+  ...
+  const changePage = (page) => {
+    window.location.href = "#";
+    setPage(page);
+  };
 
+  if (loading)
+    return (
+      <div className="flex">
+        <Spinner // <- Composant spécial issu de react-bootsrap (https://react-bootstrap.github.io/components/spinners/)
+          animation="border"
+          variant="primary"
+          className="mx-auto mt-5"
+        />
+      </div>
+    );
+  if (page === "home") {
+    return <Home epaves={epaves} changePage={changePage}></Home>;
+  } else if (page === "list") {
+    return <List epaves={epaves} changePage={changePage}></List>;
+  }
+}
+```
