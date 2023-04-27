@@ -3,7 +3,7 @@ Ce projet à pour but d'afficher les différentes des épaves de la zone économ
 
 ## Composants "Pages"
 
-1. Main.jsx - point d'entrée du site
+1. Main.jsx - point d'entrée du site, charge App.jsx (voir ci-dessous)
 2. App.jsx - Chargement des données et gestion de l'affichage des différentes pages
 3. Home.jsx - Page d'accueil
 4. [List.jsx](https://github.com/cladjidane/Epaves/wiki/List.jsx) - Liste des épaves avec filtres
