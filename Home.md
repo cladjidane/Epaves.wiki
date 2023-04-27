@@ -5,7 +5,7 @@ Ce projet à pour but d'afficher les différentes des épaves de la zone économ
 
 Copie des fichiers en local
 ```nodejs
-git clone git@github.com:cladjidane/Epaves.git
+git clone https://github.com/cladjidane/Epaves.git
 cd Epaves 
 ```
 
