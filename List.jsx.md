@@ -1,11 +1,22 @@
-## Effet (useEffet()) - ligne 19
+Composant de listing des épaves avec filtre de tri. Certainement le composant le plus complexe après Mapheader.
 
-Cet effet va nous permettre d'observer les changements sur la variable d'état "Filtres". A chaque changement de celle-ci le code de l'effet va être executé.
+Ce composant va : 
 
-Voici le détail de ce qu'il se passe à l'intéreieur : 
+1. Afficher la liste des épaves par 50, un bouton en voir plus en bas de liste ajoutera 50 items de plus au clic
+2. Offrir un mécanisme de tri pour sortir les épaves par type de bateau et par profondeur
+
+## Liste des épaves et bouton "readmore"
+
+## Gestion des filtres - Tri en cours (useState)
+
+## Gestion des filtres - Effet (useEffet()) - ligne 19
+
+Cet effet va nous permettre d'observer les changements sur la variable d'état "Filtres". A chaque changement de celle-ci le code de l'effet va être exécuté.
+
+Voici le détail de ce qu'il se passe à l'intérieur : 
 
 ### Effet - 1
-Nous utilisons la fonction filter(URL) de javascript qui va nous permettre de parcourir chaque ligne du tableau original d'épaves. 
+Nous utilisons la fonction filter() de javascript qui va nous permettre de parcourir chaque ligne du tableau original d'épaves. 
 ```javascript
 epaves.features.filter()
 ```
@@ -36,23 +47,23 @@ Pour rappel, filtres contient un tableaux avec les différentes informations li�
 ```javascript
 { nom_du_champ: { value: "sa valeur", type: "between" }}
 ```
-Donc à chaque boucle nous récupérons un objet representatnt un filtre (correspondant aux champs "Filtres"). Dans notre exemple nous en avons 2.
+Donc à chaque boucle nous récupérons un objet représentant un filtre (correspondant aux champs "Filtres"). Dans notre exemple nous en avons 2.
 
 ### Effet - 4
-Ici simple vérification, si la valeur est égale à "" (vide, pas null ou undefined) c'est que nous avons selectionné dans un champ aucune valeur. Nous pouvons donc court-circuiter la boucle et renvoyer la ligne au nouveau tableau "newEpaves
+Ici simple vérification, si la valeur est égale à "" (vide, pas null ou undefined) c'est que nous avons sélectionné dans un champ aucune valeur. Nous pouvons donc court-circuiter la boucle et renvoyer la ligne au nouveau tableau "newEpaves
 ```javascript
 if (filtres[critere].value === "") continue; 
 ```
 
 ### Effet - 5
-Notre tableau de filtres contient potentiellement plusieurs filtres avec différents "types". Ces types nous servent justement ici pour réaliser la bonne opération pour déterminer si l'élement du tableau d'origine (l'épave en cours dans la boucle) correspond à notre critère de filtre.
+Notre tableau de filtres contient potentiellement plusieurs filtres avec différents "types". Ces types nous servent justement ici pour réaliser la bonne opération pour déterminer si l'élément du tableau d'origine (l'épave en cours dans la boucle) correspond à notre critère de filtre.
 Pour cela nous utilisons un switch afin d'éviter un usage intempestif de if / elseif / else.
 ```javascript
 switch (filtres[critere].type) {...}
 ```
 
 ### Effet - 6
-Cas n°1 de notre exmple, le type vaut between, nous gérons donc le cas en faisant une vérification double car nous cherchons un interval. Si trop petit ou trop grand la ligne n'est pas retournée dans le nouveau tableau. Ceci est determiné par le passage de la variable correspondance à false.
+Cas n°1 de notre exemple, le type vaut between, nous gérons donc le cas en faisant une vérification double car nous cherchons un interval. Si trop petit ou trop grand la ligne n'est pas retournée dans le nouveau tableau. Ceci est déterminé par le passage de la variable correspondance à false.
 ```javascript
 case "between":
     if (
