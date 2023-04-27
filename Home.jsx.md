@@ -21,7 +21,7 @@ L'utilisation de Slice permet de retrourner uniquement 6 items du tableau d'épa
 ```
 Nous ajoutons avant le slice() un filter() afin de ne retourner que des épaves dont on connaît le nom (c'est mieux que "inconnu" !)
 
-A noter aussi l'usage d'une fonction de render dédiée à l'affichage des 6 items sous forme de cards
+A noter aussi l'usage d'une fonction de render dédiée (_renderCards()) à l'affichage des 6 items sous forme de cards
 ```js
 function Home({ epaves, changePage }) {
   const _renderCards = () => {
