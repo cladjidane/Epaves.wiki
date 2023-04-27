@@ -17,3 +17,31 @@ L'utilisation de Slice permet de retrourner uniquement 6 items du tableau d'épa
    .filter((epave) => epave.properties.nom)
    .slice(-6);
 ```
+Nous ajoutons avant le slice() un filter() afin de ne retourner que des épaves dont on connaît le nom (c'est mieux que "inconnu" !)
+
+A noter aussi l'usage d'une fonction de render dédiée à l'affichage des 6 items sous forme de cards
+```js
+function Home({ epaves, changePage }) {
+  const _renderCards = () => {
+    const lastEpaves = epaves.features
+      .filter((epave) => epave.properties.nom)
+      .slice(-6);
+
+    return lastEpaves.map((epave, i) => (
+      ...
+    ));
+  };
+
+  return (
+    <div className="App">
+      <Header></Header>
+      <main>
+        ...
+        <div className="album py-5 bg-light">
+          <div className="container">
+            <h2>Dernières épaves</h2>
+            <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+              {epaves && _renderCards()} // <- function de render dedié
+            </div>
+            ...
+```
