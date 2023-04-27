@@ -35,7 +35,6 @@ function App() {
         const response = await fetch(url);
         const json = await response.json();
         setEpaves(json.epaves);
-        setLoading(false);
       } catch (error) {
         console.log("error", error);
       }
@@ -43,7 +42,6 @@ function App() {
 
     fetchData();
     setEpaves(sourceEpaves)
-    setLoading(false);
   }, []); // <- Tableau vide pour n'executer l'effet qu'une seule fois au montage du composant !
   ...
 ```
