@@ -41,7 +41,7 @@ function Home({ epaves, changePage }) {
           <div className="container">
             <h2>Dernières épaves</h2>
             <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
-              {epaves && _renderCards()} // <- function de render dedié
+              {epaves && _renderCards()} // <- function de render dediée
             </div>
             ...
 ```
