@@ -1,6 +1,11 @@
 Ce projet à pour but d'afficher les différentes des épaves de la zone économique exclusive française (ZEE)
 [-> Plus de détails sur les sources ](https://services.data.shom.fr/geonetwork/srv/fre/catalog.search#/metadata/BDML_EPAVES.xml)
 
+Installation du projet 
+```nodejs
+npm install
+```
+
 ## Composants "Pages"
 
 1. Main.jsx - point d'entrée du site, charge App.jsx (voir ci-dessous)
