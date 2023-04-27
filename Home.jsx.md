@@ -9,6 +9,6 @@ Composant relativement simple qui affiche
 ## Liste de 6 épaves
 
 L'utilisation de Slice permet de retrourner uniquement 6 items du tableau d'épaves.
-```wiki
+```citation
 La méthode slice() renvoie un objet tableau, contenant une copie superficielle (shallow copy) d'une portion du tableau d'origine, la portion est définie par un indice de début et un indice de fin (exclus). Le tableau original ne sera pas modifié.
 ```
