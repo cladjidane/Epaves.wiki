@@ -4,7 +4,9 @@ Composant relativement simple qui affiche
 1. Une liste de 6 épaves.
 3. Un bouton permettant de "changer de page"
 
-## Carte Mapheader -> Voir la page dédiée
+## Carte Mapheader
+
+ -> Voir la page dédiée
 
 ## Liste de 6 épaves
 
