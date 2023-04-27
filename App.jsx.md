@@ -50,10 +50,27 @@ function App() {
 Nous retrouvons dans ce composant un gestionnaire pour afficher un loader le temps de récupérer les données.
 Nous définissons aussi une petite fonction qui permettra de changer de "page"
 ```
-  ...
+ function App() {
   const [loading, setLoading] = useState(true);
   const [page, setPage] = useState("home");
-  ...
+  const [epaves, setEpaves] = useState(null);
+
+  useEffect(() => {
+    const url = "https://isenapi.koality.pw/api/epaves";
+    const fetchData = async () => {
+      try {
+        const response = await fetch(url);
+        const json = await response.json();
+        setEpaves(json.epaves);
+        setLoading(false);
+      } catch (error) {
+        console.log("error", error);
+      }
+    };
+
+    fetchData();
+  }, []);
+
   const changePage = (page) => {
     window.location.href = "#";
     setPage(page);
@@ -62,7 +79,7 @@ Nous définissons aussi une petite fonction qui permettra de changer de "page"
   if (loading)
     return (
       <div className="flex">
-        <Spinner // <- Composant spécial issu de react-bootsrap (https://react-bootstrap.github.io/components/spinners/)
+        <Spinner // <- Tips ! composant issu de React-Bottsrap https://react-bootstrap.github.io/components/spinners/
           animation="border"
           variant="primary"
           className="mx-auto mt-5"
