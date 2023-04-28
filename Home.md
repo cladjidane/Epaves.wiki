@@ -21,23 +21,23 @@ Démarrer le serveur de développement
 npm run dev
 ```
 
-## Composants "Pages"
+## 📋 Composants "Pages"
 
 1. Main.jsx - point d'entrée du site, charge App.jsx (voir ci-dessous)
 2. [App.jsx](https://github.com/cladjidane/Epaves/wiki/App.jsx) - Chargement des données et gestion de l'affichage des différentes pages
 3. [Home.jsx](https://github.com/cladjidane/Epaves/wiki/Home.jsx) - Page d'accueil
 4. [List.jsx](https://github.com/cladjidane/Epaves/wiki/List.jsx) - Liste des épaves avec filtres
 
-## Composants "Layout"
+## 📦 Composants "Layout"
 
 1. Header.jsx
 2. Mapheader.jsx
 3. Footer.jsx
 
-## Composants "utilitaires"
+## 💻 Composants "utilitaires"
 
 1. Card.jsx
 2. Filter.jsx
 
-## Fixtures
+## 📚 Fixtures
 Retrouvez un jeu de données au format GEOJSON dans le dossier src/datas/epaves-zee.json
