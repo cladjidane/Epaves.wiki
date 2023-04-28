@@ -40,4 +40,4 @@ npm run dev
 2. Filter.jsx
 
 ## 📚 Fixtures
-Retrouvez un jeu de données au format GEOJSON dans le dossier src/datas/epaves-zee.json
+Retrouvez un jeu de données au format GEOJSON dans le dossier [src/datas/epaves-zee.json](https://github.com/cladjidane/Epaves/blob/master/src/datas/epaves-zee.json)
