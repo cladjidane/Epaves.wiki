@@ -13,6 +13,56 @@ Ce composant va :
 
 Cet effet va nous permettre d'observer les changements sur la variable d'état "Filtres". A chaque changement de celle-ci le code de l'effet va être exécuté.
 
+Voici l'effet en entier que nous décortiquons plus bas : 
+```js
+  useEffect(() => {
+    let newEpaves = epaves.features.filter((epave, i) => { 
+      let correspondance = true; 
+      for (let critere in filtres) { 
+        if (filtres[critere].value === "") continue; 
+        switch (filtres[critere].type) {
+          case "between": 
+            if (
+              epave.properties[critere] < filtres[critere].value[0] ||
+              epave.properties[critere] > filtres[critere].value[1]
+            )
+              correspondance = false;
+            break;
+          case "egal": 
+            if (epave.properties[critere] === null) {
+              correspondance = false;
+              break;
+            }
+            if (
+              !epave.properties[critere]
+                .toLowerCase()
+                .includes(filtres[critere].value.toLowerCase())
+            )
+              correspondance = false;
+            break;
+        }
+      }
+
+      return correspondance; 
+    });
+    setEpavesFiltered(newEpaves); 
+  }, [filtres]);
+```
+
+### 1️⃣ Définition du tableau d'épaves filtrer
+Nous parcourons toutes les lignes du tableau `epaves` et n'affectons au nouveau tableau `newEpaves` que les items qui correspondant à nos filtres.  
+Nous mettons ensuite à jour notre variable d'état `epavesFiltered` avec le nouveau tableau
+```js
+  useEffect(() => {
+    let newEpaves = epaves.features.filter((epave, i) => { 
+     ...
+    });
+    setEpavesFiltered(newEpaves);
+  }, [filtres]);
+```
+
+
+
 Voici le détail de ce qu'il se passe à l'intérieur : 
 
 ### 1️⃣
