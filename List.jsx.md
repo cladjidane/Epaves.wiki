@@ -55,11 +55,32 @@ Nous mettons ensuite à jour notre variable d'état `epavesFiltered` avec le nou
 ```js
   useEffect(() => {
     let newEpaves = epaves.features.filter((epave, i) => { 
-     ...
+     ... // est-ce que cette épave match avec nos filtres ?
     });
     setEpavesFiltered(newEpaves);
   }, [filtres]);
 ```
+
+### 2️⃣ Du bon usage de `filter()` [voir la doc](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
+La méthode `filter()` crée et retourne un nouveau tableau contenant tous les éléments du tableau d'origine qui remplissent une condition déterminée par la fonction `callback` qui est une fonction de test (ou prédicat) à appliquer à chaque élément du tableau.
+Cette fonction renvoie true — ou une valeur équivalente — si l'élément doit être conservé pour le tableau résultat et false dans le cas contraire.  
+Nous définissons une variable `correspondance` qui par défaut vaut true. Si nous constatons que l'item courant ne correspond pas à nos filtres, nous passons `correspondance` à false.
+
+```js
+  useEffect(() => {
+    let newEpaves = epaves.features.filter((epave, i) => { 
+      let correspondance = true;      
+      ... // est-ce que cette épave match avec nos filtres, si non correspondance = false
+      return correspondance; 
+    });
+    setEpavesFiltered(newEpaves);
+  }, [filtres]);
+```
+
+
+
+
+
 
 
 
