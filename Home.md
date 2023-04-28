@@ -1,6 +1,8 @@
 Ce projet à pour but d'afficher les différentes des épaves de la zone économique exclusive française (ZEE)
 [-> Plus de détails sur les sources ](https://services.data.shom.fr/geonetwork/srv/fre/catalog.search#/metadata/BDML_EPAVES.xml)
 
+![Démo](https://github.com/cladjidane/Epaves/blob/master/demo.gif)
+
 ## Installation (via un terminal)
 
 Copie des fichiers en local
