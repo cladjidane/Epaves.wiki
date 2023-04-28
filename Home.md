@@ -3,7 +3,7 @@ Ce projet à pour but d'afficher les différentes des épaves de la zone économ
 
 ![Démo](https://github.com/cladjidane/Epaves/blob/master/demo.gif)
 
-## Installation (via un terminal)
+## 🎨 Installation (via un terminal)
 
 ### Pré-requis
 * Avoir installé [nodejs](https://nodejs.org/en)  
