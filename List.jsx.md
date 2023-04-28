@@ -15,7 +15,7 @@ Cet effet va nous permettre d'observer les changements sur la variable d'état "
 
 Voici le détail de ce qu'il se passe à l'intérieur : 
 
-### Effet - 1
+### 1️⃣
 Nous utilisons la fonction filter() de javascript qui va nous permettre de parcourir chaque ligne du tableau original d'épaves. 
 ```javascript
 epaves.features.filter()
@@ -31,14 +31,14 @@ Le résultat est stocké dans la variable "newEpaves"
 let newEpaves = epaves.features.filter((epave, i) => {...})
 ```
 
-### Effet - 2
+### 2️⃣
 Il nous faut maintenant écrire le code qui va gérer quand unn ligne vaut true ou false.
 Par défaut on considère que la ligne est true et sera donc intégrée au nouveau tableau d'épaves.
 ```javascript
 let correspondance = true
 ```
 
-### Effet - 3
+### 3️⃣
 Nous allons parcourir le tableau des filtres contenus dans la variable d'état "filtres" 
 ```javascript
 for (let critere in filtres) { ... }
@@ -49,20 +49,20 @@ Pour rappel, filtres contient un tableaux avec les différentes informations li�
 ```
 Donc à chaque boucle nous récupérons un objet représentant un filtre (correspondant aux champs "Filtres"). Dans notre exemple nous en avons 2.
 
-### Effet - 4
+### 4️⃣
 Ici simple vérification, si la valeur est égale à "" (vide, pas null ou undefined) c'est que nous avons sélectionné dans un champ aucune valeur. Nous pouvons donc court-circuiter la boucle et renvoyer la ligne au nouveau tableau "newEpaves
 ```javascript
 if (filtres[critere].value === "") continue; 
 ```
 
-### Effet - 5
+### 5️⃣
 Notre tableau de filtres contient potentiellement plusieurs filtres avec différents "types". Ces types nous servent justement ici pour réaliser la bonne opération pour déterminer si l'élément du tableau d'origine (l'épave en cours dans la boucle) correspond à notre critère de filtre.
 Pour cela nous utilisons un switch afin d'éviter un usage intempestif de if / elseif / else.
 ```javascript
 switch (filtres[critere].type) {...}
 ```
 
-### Effet - 6
+### 6️⃣
 Cas n°1 de notre exemple, le type vaut between, nous gérons donc le cas en faisant une vérification double car nous cherchons un interval. Si trop petit ou trop grand la ligne n'est pas retournée dans le nouveau tableau. Ceci est déterminé par le passage de la variable correspondance à false.
 ```javascript
 case "between":
@@ -74,7 +74,7 @@ case "between":
     break;
 ```
 
-### Effet 7 - 
+### 7️⃣
 
  
 
