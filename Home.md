@@ -11,14 +11,14 @@ Via Git
 git clone https://github.com/cladjidane/Epaves.git
 cd Epaves 
 ```
-2 - Ou télécharger l'[archive du projet](https://github.com/cladjidane/Epaves/archive/refs/heads/master.zip)
+Ou télécharger l'[archive du projet](https://github.com/cladjidane/Epaves/archive/refs/heads/master.zip)
 
-3 - Puis installation des dépendances
+2 - Puis installation des dépendances
 ```nodejs
 npm install
 ```
 
-Démarrer le serveur de développement
+3 - Démarrer le serveur de développement
 ```nodejs
 npm run dev
 ```
