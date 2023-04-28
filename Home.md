@@ -6,10 +6,12 @@ Ce projet à pour but d'afficher les différentes des épaves de la zone économ
 ## Installation (via un terminal)
 
 Copie des fichiers en local
+Via Git
 ```nodejs
 git clone https://github.com/cladjidane/Epaves.git
 cd Epaves 
 ```
+Ou télécharger l'[archive du projet](https://github.com/cladjidane/Epaves/archive/refs/heads/master.zip)
 
 Puis installation des dépendances
 ```nodejs
