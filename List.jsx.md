@@ -77,7 +77,22 @@ Nous définissons une variable `correspondance` qui par défaut vaut true. Si no
   }, [filtres]);
 ```
 
-
+### 3️⃣ Boucle sur les filtres
+A présent nous allons parcourir notre tableau de filtres pour vérifier si, à chaque boucle sur le tableau `epaves` l'une d'elle match ou pas avec un de nos critères de filtres.
+Par défaut nous court-circuitons la boucle courant si un critère possède une valeur vide `if (filtres[critere].value === "") continue;`
+```js
+  useEffect(() => {
+    let newEpaves = epaves.features.filter((epave, i) => { 
+      ...
+      for (let critere in filtres) { 
+        if (filtres[critere].value === "") continue; 
+        ... // tests si l'épave match avec les filtres
+      }
+      ...
+    });
+    setEpavesFiltered(newEpaves);
+  }, [filtres]);
+```
 
 
 
